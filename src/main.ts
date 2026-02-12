@@ -1,6 +1,8 @@
 import { bootstrapApplication } from '@angular/platform-browser';
+import { AppComponent } from './app/app.component';
 import { appConfig } from './app/app.config';
-import { App } from './app/app';
+import { ThemeService } from './app/core/services/theme.services';
 
-bootstrapApplication(App, appConfig)
-  .catch((err) => console.error(err));
+bootstrapApplication(AppComponent, appConfig).then(ref => {
+  ref.injector.get(ThemeService).init();
+});

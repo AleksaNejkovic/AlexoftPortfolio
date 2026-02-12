@@ -1,0 +1,22 @@
+<span
+  class="i"
+  [style.width.px]="px"
+  [style.height.px]="px"
+>
+  @if (icon.type === 'svg') {
+    <span
+      class="svgWrap"
+      [innerHTML]="icon.value"
+      [style.width.px]="px"
+      [style.height.px]="px">
+    </span>
+  } @else {
+    <img
+      class="imgIcon"
+      [src]="icon.value"
+      [style.width.px]="px"
+      [style.height.px]="px"
+      alt=""
+    />
+  }
+</span>

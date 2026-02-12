@@ -1,0 +1,178 @@
+.sliderWrap{
+  width: 100%;
+  height: 100%;
+  max-width: none;   
+  margin: 0;        
+  padding: 0;       
+  position: relative;
+  isolation: isolate;
+
+  display: grid;
+  grid-template-rows: 1fr auto auto; 
+}
+
+.frame{
+  position: relative;
+  border-radius: 26px;
+  overflow: hidden;
+  margin-top: 0;  
+  height: 100%;  
+  min-height: 0; 
+}
+
+.slides{
+  display: flex;
+  width: 100%;
+  transition: transform .55s ease;
+}
+
+.slide{
+  min-width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.card{
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid color-mix(in oklab, var(--border) 90%, transparent);
+  background: color-mix(in oklab, var(--card2) 82%, transparent);
+}
+
+.media{
+  flex: 1 1 auto;
+  min-height: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+
+
+
+
+.media.hasImg{
+  background: transparent;
+}
+
+.media img{
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  display: block;
+  pointer-events: none;
+}
+
+.placeholder{
+  text-align: center;
+  padding: 26px;
+}
+
+.phTitle{
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: -.02em;
+}
+
+.phCap{
+  margin-top: 10px;
+  color: var(--muted);
+  font-weight: 800;
+}
+
+.caption{
+  flex: 0 0 auto; 
+  padding: 14px 16px 16px;
+  background: color-mix(in oklab, var(--card) 82%, transparent);
+}
+
+.title{
+  font-weight: 900;
+  font-size: 18px;
+}
+
+.sub{
+  margin-top: 6px;
+  color: var(--muted);
+  font-weight: 800;
+}
+
+/* arrows */
+.navBtn{
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: color-mix(in oklab, var(--card) 70%, transparent);
+  color: var(--txt);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: transform .15s ease, filter .15s ease, opacity .15s ease;
+  opacity: .85;
+  font-size: 26px;
+  line-height: 1;
+}
+
+.navBtn:hover{
+  transform: translateY(-50%) scale(1.04);
+  filter: brightness(1.04);
+  opacity: 1;
+}
+
+.navBtn.left{ left: 7px; }
+.navBtn.right{ right: 7px; }
+
+/* dots */
+.dots{
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.dot{
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,.12);
+  cursor: pointer;
+  transition: transform .15s ease, width .15s ease, filter .15s ease;
+}
+
+.dot:hover{ transform: translateY(-1px); }
+
+.dot.active{
+  width: 22px;
+  background: linear-gradient(90deg,
+    color-mix(in oklab, var(--cyan) 55%, transparent),
+    color-mix(in oklab, var(--violet) 55%, transparent)
+  );
+  border-color: color-mix(in oklab, var(--cyan) 40%, var(--border));
+}
+
+/* counter */
+.counter{
+  margin-top: 8px;
+  text-align: center;
+  color: var(--muted);
+  font-weight: 900;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+
+@media (max-width: 740px){
+  .frame{ height: 500px; }
+  .media{ height: 300px; flex: 0 0 300px; }
+  .slide{ padding: 14px; }
+}

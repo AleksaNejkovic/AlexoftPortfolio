@@ -1,0 +1,17 @@
+<div class="buttonWrapper">
+  <button
+    type="button"
+    class="scrollHint"
+    [ngClass]="[hiddenByScroll ? 'hidden' : '', extraClass]"
+    [ngStyle]="buttonStyle"
+    (click)="onClick()"
+    [attr.aria-label]="ariaLabel"
+  >
+    <span class="scrollHint__ring" aria-hidden="true"></span>
+
+    <svg class="scrollHint__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M12 5v12" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+      <path d="M7 13l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  </button>
+</div>

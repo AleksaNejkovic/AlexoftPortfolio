@@ -1,0 +1,124 @@
+<section class="services" aria-label="Usluge">
+  <div class="panels">
+
+    <section class="panel" aria-label="Gradimo digitalna rešenja">
+      <header class="head">
+        <h2>Gradimo digitalna rešenja</h2>
+        <p>Izgradimo vaš digitalni proboj uz najnovija rešenja.</p>
+
+        <div class="benefits" aria-label="Prednosti">
+          <div class="b">
+            <hg-icon name="rocket" size="xxl"></hg-icon>
+            <div class="bTitle">Brzo isporučujemo</div>
+            <div class="bSub">MVP u 2-4 nedelje</div>
+          </div>
+
+          <div class="b">
+            <hg-icon name="stability" size="xxl"></hg-icon>
+            <div class="bTitle">Stabilan kod</div>
+            <div class="bSub">Clean arhitektura</div>
+          </div>
+
+          <div class="b">
+            <hg-icon name="optimization" size="xxl"></hg-icon>
+            <div class="bTitle">Merljiv rezultat</div>
+            <div class="bSub">Analitika i optimizacija</div>
+          </div>
+        </div>
+      </header>
+
+      <div class="cards">
+        @for (s of services; track s.id) {
+          <article class="card">
+            <div class="topRow">
+              <div class="icon" aria-hidden="true">
+                @if (s.icon === 'analytics') {
+                  <hg-icon name="data" size="xxl"></hg-icon>
+                } @else if (s.icon === 'mobile') {
+                  <hg-icon name="mobile" size="xxl"></hg-icon>
+                } @else {
+                  <hg-icon name="dotnet" size="xxl"></hg-icon>
+                }
+              </div>
+
+              <div class="meta">
+                <h3>{{ s.title }}</h3>
+                <div class="pill">{{ s.badge }}</div>
+              </div>
+            </div>
+
+            <p class="desc">{{ s.desc }}</p>
+
+            <ul class="list" aria-label="Šta dobijate">
+              @for (it of s.points; track $index) {
+                <li>{{ it }}</li>
+              }
+            </ul>
+
+            <div class="chips" aria-label="Tehnologije">
+              @for (t of s.stack; track $index) {
+                <span class="chip">{{ t }}</span>
+              }
+            </div>
+
+            <a class="more" [routerLink]="s.link">
+              Pogledaj primere
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+        }
+      </div>
+    </section>
+
+    <section class="panel" aria-label="Kako radimo">
+      <header class="head">
+        <h2>Kako radimo</h2>
+        <p>Jasan proces, brza isporuka i kontinuirana podrška.</p>
+      </header>
+
+      <section class="process" aria-label="Proces rada">
+        <div class="steps">
+          <div class="step">
+            <div class="num">01</div>
+            <div class="stTitle">Kratak briefing</div>
+            <div class="stSub">Ciljevi, korisnici, prioriteti</div>
+          </div>
+          <div class="step">
+            <div class="num">02</div>
+            <div class="stTitle">Plan & dizajn</div>
+            <div class="stSub">UX tok, UI stil, prototip</div>
+          </div>
+          <div class="step">
+            <div class="num">03</div>
+            <div class="stTitle">Implementacija</div>
+            <div class="stSub">Kod, testovi, integracije</div>
+          </div>
+          <div class="step">
+            <div class="num">04</div>
+            <div class="stTitle">Launch & podrška</div>
+            <div class="stSub">Deploy, monitoring, iteracije</div>
+          </div>
+        </div>
+      </section>
+
+      <div class="stats" aria-label="Brojevi">
+        <div class="stat">
+          <hg-icon name="calendar" size="xxl"></hg-icon>
+          <div class="val">3+</div>
+          <div class="lbl">Godine iskustva</div>
+        </div>
+        <div class="stat">
+          <hg-icon name="project" size="xxl"></hg-icon>
+          <div class="val">10+</div>
+          <div class="lbl">Projekata</div>
+        </div>
+        <div class="stat">
+          <hg-icon name="response" size="xxl"></hg-icon>
+          <div class="val">24h</div>
+          <div class="lbl">Odgovor</div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</section>

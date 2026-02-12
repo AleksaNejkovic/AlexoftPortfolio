@@ -1,0 +1,68 @@
+<footer class="footer">
+  <div class="shell">
+
+    <section class="cta" aria-label="Footer call to action">
+      <div class="ctaIcon" aria-hidden="true">
+
+        <hg-icon name="meeting2" size="xxxl"></hg-icon>
+      </div>
+
+      <h3 class="ctaTitle">{{ cta.title }}</h3>
+      <p class="ctaText">{{ cta.subtitle }}</p>
+
+      <a class="ctaBtn" [href]="cta.buttonHref">
+        {{ cta.buttonText }}
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </section>
+
+    <section class="grid" aria-label="Footer navigation">
+
+      <div class="col contact">
+        <h4>Contact</h4>
+
+        <a class="item" [href]="contact.phone.href">
+            <hg-icon name="phone" size="lg"></hg-icon>
+          <span>{{ contact.phone.label }}</span>
+        </a>
+
+        <a class="item" [href]="contact.address.href" target="_blank" rel="noreferrer">
+          <hg-icon name="location" size="lg"></hg-icon>
+          <span class="pre">{{ contact.address.label }}</span>
+        </a>
+
+        <a class="item" [href]="contact.email.href">
+          <hg-icon name="mail" size="lg"></hg-icon>
+          <span>{{ contact.email.label }}</span>
+        </a>
+      </div>
+
+
+      @for (col of columns; track col.title) {
+        <nav class="col" aria-label="{{ col.title }}">
+          <h4>{{ col.title }}</h4>
+
+          <ul>
+            @for (l of col.links; track l.label) {
+              <li><a [href]="l.href">{{ l.label }}</a></li>
+            }
+          </ul>
+        </nav>
+      }
+    </section>
+
+
+    <div class="bottom">
+      <div class="copy">
+        ©Copyright <span class="brand">ALEXOFT.com</span> All rights reserved. {{ year }}
+      </div>
+
+      <div class="legal">
+        @for (l of legalLinks; track l.label) {
+          <a [href]="l.href">{{ l.label }}</a>
+        }
+        <button type="button" class="top" (click)="scrollToTop()">Nazad na vrh</button>
+      </div>
+    </div>
+  </div>
+</footer>

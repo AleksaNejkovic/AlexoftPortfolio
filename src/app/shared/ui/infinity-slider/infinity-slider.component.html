@@ -1,0 +1,17 @@
+<div class="techMarquee">
+  <div class="marquee" #wrap (mouseenter)="paused=true" (mouseleave)="paused=false">
+    <div class="track" #track>
+      @for (r of repeats; track $index) {
+        <div class="row">
+          @for (c of technologies; track $index) {
+            <button type="button" class="chip" (click)="onPick(c)">
+              <span class="dot"></span>
+              <span class="name">{{ c }}</span>
+              <span class="pill"><hg-icon name="pointer" size="lg"></hg-icon></span>
+            </button>
+          }
+        </div>
+      }
+    </div>
+  </div>
+</div>

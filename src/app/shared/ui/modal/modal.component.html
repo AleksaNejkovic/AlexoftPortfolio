@@ -1,0 +1,6 @@
+<div class="modal" [class.show]="open" (click)="backdrop($event)" aria-hidden="{{!open}}">
+      <div class="card" *ngIf="open">
+        <button (click)="close.emit()">✕</button>
+        <ng-content />
+      </div>
+    </div>

@@ -1,0 +1,283 @@
+<section class="contact" aria-label="Kontakt">
+  <div class="container">
+
+
+    <div class="panel top">
+      <div class="topBar" aria-hidden="true">
+        <div class="socialDots">
+          <span></span><span></span><span></span>
+        </div>
+        <div class="brand">
+          <span class="logo"></span>
+          <span class="name">{{ info.brand }}</span>
+        </div>
+        <div class="menu">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+
+      <div class="topGrid">
+        <div class="intro">
+          <h2>{{ info.title }}</h2>
+          <p>{{ info.text }}</p>
+
+          <div class="introBadges" aria-label="Istaknuto">
+            <span class="badge">Brz odgovor</span>
+            <span class="badge">Jasan proces</span>
+            <span class="badge">Bez “magle”</span>
+          </div>
+
+    
+        <div class="ctaBlock">
+          <div class="ctaTitle">Spremni da pokrenemo projekat?</div>
+          <div class="ctaText">
+            Opiši ideju, mi ćemo predložiti optimalno tehničko rešenje.
+          </div>
+          <div class="process">
+          <div class="step">
+            <div class="stepIcon">1</div>
+            <div>
+              <div class="stepTitle">Analiza zahteva</div>
+              <div class="stepText">Razumemo cilj i definišemo konkretan plan.</div>
+            </div>
+          </div>
+
+        <div class="step">
+          <div class="stepIcon">2</div>
+          <div>
+            <div class="stepTitle">Razvoj rešenja</div>
+            <div class="stepText">Gradimo čisto, skalabilno i dokumentovano rešenje.</div>
+          </div>
+  </div>
+
+  <div class="step">
+    <div class="stepIcon">3</div>
+       <div>
+    <div class="stepTitle">Implementacija</div>
+      <div class="stepText">Testiranje, puštanje i kontinuirana podrška.</div>
+      </div>
+  </div>
+  <div class="step">
+  <div class="stepIcon">4</div>
+  <div>
+    <div class="stepTitle">Deploy + stabilizacija</div>
+    <div class="stepText">Puštanje u produkciju, monitoring i brzi hotfix kada treba.</div>
+  </div>
+</div>
+
+<div class="step">
+  <div class="stepIcon">5</div>
+  <div>
+    <div class="stepTitle">Rast i iteracije</div>
+    <div class="stepText">Nove funkcije, optimizacije i kontinuirano unapređenje sistema.</div>
+  </div>
+</div>
+
+</div>
+
+</div>
+
+        </div>
+
+        <div class="rightStack">
+          <div class="infoCards">
+            <div class="miniCard">
+              <div class="miniIcon" aria-hidden="true">
+   
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11Z"
+                    stroke="currentColor" stroke-width="1.7"
+                  />
+                  <path
+                    d="M12 12.3A2.3 2.3 0 1 0 12 7.7a2.3 2.3 0 0 0 0 4.6Z"
+                    stroke="currentColor" stroke-width="1.7"
+                  />
+                </svg>
+              </div>
+              <div class="miniTitle">{{ info.addressTitle }}</div>
+              <div class="miniText">
+                @for (l of info.addressLines; track l) { <div>{{ l }}</div> }
+              </div>
+            </div>
+
+            <div class="miniCard">
+              <div class="miniIcon" aria-hidden="true">
+              
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M8.5 10.2c1.1 2.3 3 4.2 5.3 5.3l1.7-1.7c.4-.4 1-.5 1.5-.3l2.1.7c.6.2 1 .7 1 1.3V19c0 .8-.7 1.5-1.5 1.5C10 20.5 3.5 14 3.5 6A1.5 1.5 0 0 1 5 4.5h3.8c.6 0 1.1.4 1.3 1l.7 2.1c.2.5.1 1.1-.3 1.5l-1.7 1.7Z"
+                    stroke="currentColor" stroke-width="1.7"
+                  />
+                </svg>
+              </div>
+              <div class="miniTitle">{{ info.contactTitle }}</div>
+              <div class="miniText">
+                <div>{{ info.phone }}</div>
+                <div>{{ info.email }}</div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="chartCard" aria-label="Grafik odgovora">
+            <div class="chartHead">
+              <div class="chartTitle">Odgovor i tok saradnje</div>
+              <span class="chip">24–48h</span>
+            </div>
+
+            <div class="chartSub muted">
+              Tipičan tok: upit → brz odgovor → dogovor → isporuka.
+            </div>
+
+            <svg class="chart" viewBox="0 0 520 160" role="presentation" aria-hidden="true">
+              <defs>
+                <linearGradient id="cg" x1="0" x2="1">
+                  <stop offset="0" stop-color="rgba(88,102,255,.55)"/>
+                  <stop offset="1" stop-color="rgba(0,200,180,.45)"/>
+                </linearGradient>
+              </defs>
+
+              <g opacity=".55">
+                <path d="M30 130H490" stroke="rgba(16,18,28,.10)" stroke-width="1"/>
+                <path d="M30 98H490"  stroke="rgba(16,18,28,.07)" stroke-width="1"/>
+                <path d="M30 66H490"  stroke="rgba(16,18,28,.07)" stroke-width="1"/>
+                <path d="M30 34H490"  stroke="rgba(16,18,28,.07)" stroke-width="1"/>
+              </g>
+
+              <path
+                d="M30 120
+                   C90 92, 120 106, 170 78
+                   C220 48, 260 56, 300 66
+                   C350 80, 390 46, 430 58
+                   C460 66, 475 54, 490 46
+                   L490 130 L30 130 Z"
+                fill="url(#cg)" opacity=".22"
+              />
+
+              <path
+                d="M30 120
+                   C90 92, 120 106, 170 78
+                   C220 48, 260 56, 300 66
+                   C350 80, 390 46, 430 58
+                   C460 66, 475 54, 490 46"
+                fill="none" stroke="rgba(88,102,255,.75)" stroke-width="5" stroke-linecap="round"
+              />
+
+              <g fill="rgba(0,200,180,.95)">
+                <circle cx="30" cy="120" r="4"/>
+                <circle cx="170" cy="78" r="4"/>
+                <circle cx="300" cy="66" r="4"/>
+                <circle cx="430" cy="58" r="4"/>
+                <circle cx="490" cy="46" r="4"/>
+              </g>
+            </svg>
+
+            <div class="chartLegend">
+              <span><i class="dot"></i> Brz odgovor</span>
+              <span><i class="dot"></i> Stabilan tok</span>
+              <span><i class="dot"></i> Transparentno</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="panel mapPanel">
+      <div class="mapWrap">
+        <iframe
+          class="map"
+          [src]="mapSrc"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+
+        <a class="mapBtn" [href]="info.directionsHref" target="_blank" rel="noreferrer">
+          {{ info.directionsLabel }}
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+
+
+<div class="panel formPanel">
+  <div class="formWrapper">
+
+
+    <div class="formIntro centered">
+      <h3>Zatraži demo</h3>
+      <p class="muted">
+        Zainteresovan si za saradnju? Piši nam — javljamo se brzo i jasno.
+      </p>
+    </div>
+
+
+    <form class="form full" [formGroup]="form" (ngSubmit)="submit()">
+      
+      <div class="row2">
+        <label class="field">
+          <span class="lab">Ime i prezime*</span>
+          <input formControlName="fullName" placeholder="Unesi svoje ime..." />
+          @if (touched('fullName') && form.controls.fullName.invalid) {
+            <small>Minimum 2 karaktera.</small>
+          }
+        </label>
+
+        <label class="field">
+          <span class="lab">Pozicija*</span>
+          <input formControlName="jobPosition" placeholder="Unesi svoju poziciju..." />
+          @if (touched('jobPosition') && form.controls.jobPosition.invalid) {
+            <small>Minimum 2 karaktera.</small>
+          }
+        </label>
+      </div>
+
+      <div class="row2">
+        <label class="field">
+          <span class="lab">Email adresa*</span>
+          <input formControlName="email" placeholder="Unesi email..." />
+          @if (touched('email') && form.controls.email.invalid) {
+            <small>Unesi ispravnu email adresu.</small>
+          }
+        </label>
+
+        <label class="field">
+          <span class="lab">Telefon*</span>
+          <input formControlName="phone" placeholder="Unesi broj telefona..." />
+          @if (touched('phone') && form.controls.phone.invalid) {
+            <small>Minimum 6 karaktera.</small>
+          }
+        </label>
+      </div>
+
+      <label class="field">
+        <span class="lab">Poruka*</span>
+        <textarea formControlName="message" rows="5" placeholder="Napiši poruku..."></textarea>
+        @if (touched('message') && form.controls.message.invalid) {
+          <small>Minimum 10 karaktera.</small>
+        }
+      </label>
+
+      <div class="actions centered">
+        <button class="btn" type="submit">Pošalji upit</button>
+        <button class="btn ghost" type="button" (click)="reset()">Resetuj</button>
+        <span class="status">{{ status }}</span>
+      </div>
+
+    </form>
+  </div>
+</div>
+
+
+  </div>
+   <app-scroll-hint
+      target="#after-all"
+      ariaLabel="Skroluj dalje"
+      [autoHideOnScroll]="true"
+      [hideAfterPx]="1720"
+      [scrollOffset]="450"
+      [bottomPx]="-78">
+    </app-scroll-hint>
+</section>
+<div id="after-all"></div>

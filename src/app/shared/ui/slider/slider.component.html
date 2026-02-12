@@ -1,0 +1,58 @@
+<div class="sliderWrap"
+     (mouseenter)="onEnter()"
+     (mouseleave)="onLeave()">
+
+  <div class="frame">
+    <div class="slides"
+         [style.transform]="'translateX(' + (-index * 100) + '%)'">
+
+      @for (s of slides; track $index) {
+        <div class="slide">
+          <div class="card">
+            <div class="media" [class.hasImg]="!!s.image">
+              @if (s.image) {
+                <img [src]="s.image!" [alt]="s.title" />
+              } @else {
+                <div class="placeholder">
+                  <div class="phTitle">{{ s.title }}</div>
+                  <div class="phCap">{{ s.caption }}</div>
+                </div>
+              }
+            </div>
+
+            <div class="caption">
+              <div class="title">{{ s.title }}</div>
+              @if (s.caption) {
+                <div class="sub">{{ s.caption }}</div>
+              }
+            </div>
+          </div>
+        </div>
+      }
+
+    </div>
+
+    <!-- arrows -->
+    <button class="navBtn left" type="button" (click)="prev()" aria-label="Previous">‹</button>
+    <button class="navBtn right" type="button" (click)="next()" aria-label="Next">›</button>
+  </div>
+
+  <!-- dots -->
+  @if (slides.length > 1) {
+    <div class="dots">
+      @for (_ of slides; track $index) {
+        <button
+          type="button"
+          class="dot"
+          [class.active]="$index === index"
+          (click)="goTo($index)"
+          [attr.aria-label]="'Go to slide ' + ($index + 1)">
+        </button>
+      }
+    </div>
+
+    <div class="counter">
+      {{ index + 1 }} / {{ slides.length }}
+    </div>
+  }
+</div>

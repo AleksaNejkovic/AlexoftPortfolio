@@ -1,0 +1,65 @@
+:host{
+  position: relative;
+  inset: 0;      
+  display: block;
+  z-index: 9999;
+  pointer-events: none; 
+}
+
+.scrollHint{
+  pointer-events: auto;
+  position: absolute;
+  left: 50%;
+  bottom: 26px;
+  transform: translateX(-50%);
+  z-index: 9999;
+
+  width: 52px;
+  height: 52px;
+  border-radius: 999px;
+
+  display: grid;
+  place-items: center;
+
+  border: 1px solid rgba(255,255,255,0.18);
+  background: rgba(58, 3, 255, 0.1);
+  backdrop-filter: blur(8px);
+  color: rgba(245,248,255,.92);
+
+  cursor: pointer;
+  transition: opacity 220ms ease, transform 220ms ease, filter 220ms ease;
+  animation: hintFloat 1.2s ease-in-out infinite;
+}
+
+.scrollHint:hover{
+  filter: brightness(1.06);
+  transform: translateX(-50%) translateY(-1px);
+}
+
+.scrollHint.hidden{
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(-50%) translateY(10px);
+  animation: none;
+}
+
+.scrollHint__icon{ width: 22px; height: 22px; opacity: .95; }
+
+.scrollHint__ring{
+  position: absolute;
+  inset: -6px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.20);
+  opacity: 0.55;
+  animation: hintPulse 1.6s ease-out infinite;
+}
+
+@keyframes hintFloat{
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50%      { transform: translateX(-50%) translateY(6px); }
+}
+@keyframes hintPulse{
+  0%   { transform: scale(0.92); opacity: 0.65; }
+  70%  { transform: scale(1.18); opacity: 0.0; }
+  100% { transform: scale(1.18); opacity: 0.0; }
+}

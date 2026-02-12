@@ -1,0 +1,34 @@
+<section class="hero">
+  <div class="heroBg"></div>
+  <div class="heroBottomFade"></div>
+
+  <div class="heroInner">
+    <div class="copy">
+      <h1 class="titleH1">Tehnologije za<br />Vaš rast i uspeh</h1>
+      <p>Izgradimo vaš digitalni svet<br />uz najnovija rešenja.</p>
+
+      <a class="cta" routerLink="/projects">Pogledaj projekte</a>
+    </div>
+  </div>
+
+  <app-scroll-hint target="#services" [autoHideOnScroll]="true" [hideAfterPx]="40" [scrollOffset]="-70" [bottomPx]="-48"></app-scroll-hint>
+
+</section>
+
+<div id="services"></div>
+
+<div class="servicesWrap" #servicesWrap>
+  <app-services></app-services>
+
+  <app-scroll-hint
+  target="#after-services"
+  ariaLabel="Skroluj dalje"
+  [autoHideOnScroll]="true"
+  [hideAfterPx]="1420"
+  [scrollOffset]="450"
+  [bottomPx]="-28">
+</app-scroll-hint>
+
+</div>
+
+<div id="after-services"></div>
